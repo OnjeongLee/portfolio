@@ -17,4 +17,4 @@ python3 -m http.server 8000
 브라우저에서 http://localhost:8000 을 엽니다.
 
 ## 라이브 URL
-(배포 후 기입)
+https://onjeong-portfolio.vercel.app
