@@ -25,7 +25,7 @@
           <li><a href="#work">Work</a></li>
           <li><a href="#process">Process</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a class="nav-cta" href="mailto:onjeong026689@gmail.com">Contact</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -41,7 +41,7 @@
         <p class="lead">현장의 업무 흐름에서 문제를 찾고, 데이터를 어떤 형태로 조직해야 하는지 판단해 해결책을 설계합니다. 인쇄공장 MES에서는 고객사 미팅으로 생산 흐름을 파악해 구조를 다시 짰고, STT·LLM·RAG를 조합한 AI 서비스 두 건을 문제 정의부터 프로토타입까지 기획했습니다.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#work">케이스 스터디 보기</a>
-          <a class="btn" href="mailto:onjeong026689@gmail.com">onjeong026689@gmail.com</a>
+          <a class="btn copy-email" href="mailto:onjeong026689@gmail.com" data-email="onjeong026689@gmail.com">onjeong026689@gmail.com <span class="copy-hint">복사</span></a>
         </div>
 
         <ul class="impact" aria-label="주요 성과">
@@ -192,7 +192,20 @@
             <li><strong>40~80%</strong><span>진료 후 전달받은 정보를 즉시 잊는 비율</span></li>
             <li><strong>42.8%</strong><span>복약·주의사항을 기억하지 못하는 만성질환자</span></li>
           </ul>
-          <p class="note">기존 서비스는 암 환자에 한정되거나(루닛케어) 의사를 위한 도구(MS Dragon Copilot)여서, <b>보호자를 위한 서비스가 비어 있다</b>는 점을 기회로 정의했습니다.</p>
+          <div class="table-wrap">
+            <table class="compare compare-wide">
+              <caption>유사 서비스 비교 — 기회 정의</caption>
+              <thead>
+                <tr><th scope="col">서비스</th><th scope="col">주요 기능</th><th scope="col">한계</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">루닛케어</th><td>진료 내용 요약 · 의학 용어 뜻풀이 · 관련 정보 추천</td><td>고령 환자에게 복잡한 UI · 암 환자 한정 · 보호자 서비스 없음</td></tr>
+                <tr><th scope="row">MS Dragon Copilot</th><td>대화 자동 녹음 → 진료 기록(EMR) 생성 · 진료 정보 조회</td><td>의사 대상 서비스, 환자·보호자용 기능 없음</td></tr>
+                <tr class="pick"><th scope="row">또기요</th><td>진료 녹음 → 보호자용 요약 리포트 · 어려운 용어 자동 풀이</td><td>고령 환자와 <b>보호자</b>를 함께 대상으로</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">기존 서비스는 암 환자에 한정되거나 의사를 위한 도구여서, <b>보호자를 위한 서비스가 비어 있다</b>는 점을 기회로 정의했습니다.</p>
         </section>
 
         <div class="split">
@@ -236,6 +249,31 @@
             <li><b>검색</b><span>ChromaDB 유사도 검색</span></li>
             <li><b>쉬운 설명</b><span>GPT-4 기반 문장 생성</span></li>
           </ol>
+          <div class="detail-grid">
+            <div>
+              <h4>용어 자동 추출</h4>
+              <ul class="dash">
+                <li>KML, 서울대 의학사전 등을 기반으로 키워드 매칭</li>
+                <li>NER(개체명 인식) 모델로 의료 용어 식별</li>
+              </ul>
+            </div>
+            <div>
+              <h4>RAG 구조</h4>
+              <ul class="dash">
+                <li>사용자가 묻지 않아도 어려운 용어에 대해 자동으로 질의 생성</li>
+                <li>Retrieval: ChromaDB에서 관련 설명 검색</li>
+                <li>Generation: GPT-4 기반 LLM이 이해하기 쉬운 문장 생성</li>
+              </ul>
+            </div>
+            <div>
+              <h4>리포트 화면 구성</h4>
+              <ul class="dash">
+                <li>진료 요약 — 어려운 용어는 링크로 풀이</li>
+                <li>처방 약물 — 약 이름·복용 방법</li>
+                <li>주의사항 및 생활 수칙</li>
+              </ul>
+            </div>
+          </div>
           <div class="gallery two">
             <button class="zoom" type="button" data-src="assets/ttogiyo-workflow.jpg" data-caption="또기요 RAG 기반 LangChain 워크플로우">
               <img src="assets/ttogiyo-workflow.jpg" alt="요약 리포트에서 키워드를 추출해 임베딩 검색 후 LLM이 용어 설명을 생성하는 RAG 워크플로우 도식" loading="lazy" width="1600" height="900">
@@ -276,6 +314,14 @@
             <li><strong>4~5쪽</strong><span>핵심은 10줄인데 평균 공고문 길이</span></li>
             <li><strong>5~10시간</strong><span>공고 탐색·정리에 드는 평균 시간 <em>중소기업중앙회</em></span></li>
           </ul>
+          <div class="goals">
+            <p class="goals-title">서비스 목표</p>
+            <ol>
+              <li>인적 자원과 시간을 아끼는 쉽고 빠른 지원사업 탐색</li>
+              <li>기업 맞춤형 지원사업 추천으로 수혜 기회 확대</li>
+              <li>정책 정보의 전달 품질과 활용도를 높여 정책 신뢰도 향상에 기여</li>
+            </ol>
+          </div>
         </section>
 
         <section class="block">
@@ -311,6 +357,19 @@
           </section>
         </div>
 
+        <section class="block block-top">
+          <h3><span>05</span>답변 설계 — "왜 나에게 맞는지"까지 답한다</h3>
+          <p>스토리보드에서 "서울 소재 5~10명 규모 IT 스타트업 지원사업 3개 추천해줘" 같은 질문에, 추천 사업마다 같은 틀로 답하도록 설계했습니다.</p>
+          <ol class="answer-spec">
+            <li><b>개요</b><span>운영 기관과 지원 형태</span></li>
+            <li><b>대상</b><span>소재지·업종 등 신청 자격</span></li>
+            <li><b>주요 지원내용</b><span>공간·네트워킹·투자연계 등</span></li>
+            <li><b>왜 추천하나</b><span>질문한 기업 규모·단계와 맞는 이유</span></li>
+            <li><b>유의사항 및 전략</b><span>비용 확인, 사업계획서에 담을 평가 항목</span></li>
+          </ol>
+          <p class="note">공고 원문을 800토큰 단위로 나누면서 <b>청크마다 원본 공고 정보를 메타데이터로 연결</b>해, 답변이 어느 공고에서 왔는지 이어지도록 했습니다.</p>
+        </section>
+
         <div class="gallery three">
           <button class="zoom" type="button" data-src="assets/bizq-storyboard.jpg" data-caption="BizQ AI 서비스 스토리보드 (Figma)">
             <img src="assets/bizq-storyboard.jpg" alt="BizQ 채팅 화면 스토리보드: 서울 소재 IT 스타트업 지원사업 추천 대화" loading="lazy" width="1600" height="900">
@@ -335,20 +394,28 @@
             <div><dt>역할</dt><dd>PM · 서비스 기획(Front)</dd></div>
           </dl>
         </header>
-        <div class="split">
-          <section class="block">
-            <h3><span>문제</span>일정 리스크</h3>
-            <p>프로젝트 중 팀원 교체 같은 변수가 생겼고, 개발 일정이 늦어질 가능성이 보였습니다.</p>
-          </section>
-          <section class="block">
-            <h3><span>대응</span>범위와 사람을 다시 배치</h3>
+        <ol class="star">
+          <li>
+            <p class="star-k">Situation</p>
+            <p>아마추어 연극인과 극단을 연결하는 플랫폼의 PM을 맡았습니다. 진행 중 <b>팀원 교체</b> 같은 변수가 생겼습니다.</p>
+          </li>
+          <li>
+            <p class="star-k">Risk</p>
+            <p>이대로라면 <b>개발 일정이 늦어질 가능성</b>이 보였습니다.</p>
+          </li>
+          <li>
+            <p class="star-k">Action</p>
             <ul class="dash">
-              <li>변수를 미리 예상해 업무 분배를 조정했습니다.</li>
-              <li>필수 기능과 추가 기능을 구분해 우선순위를 다시 정했습니다.</li>
+              <li>변수를 미리 예상해 <b>업무 분배를 다시 조정</b>했습니다.</li>
+              <li>기능을 <b>필수 / 추가로 나눠</b> 필수 기능부터 끝내도록 우선순위를 재정렬했습니다.</li>
             </ul>
-            <p class="result-inline"><strong>예정보다 2주 빨리 마무리</strong></p>
-          </section>
-        </div>
+          </li>
+          <li class="star-result">
+            <p class="star-k">Result</p>
+            <p><strong>예정보다 2주 빨리 마무리</strong></p>
+          </li>
+        </ol>
+        <p class="note">문제를 미리 예측하고 해결하는 과정에서 보람을 느꼈고, 최적의 해결책을 찾아 실행하는 PM 일이 적성에 맞는다는 확신을 얻은 프로젝트입니다.</p>
       </div>
     </article>
 
@@ -362,49 +429,49 @@
         </header>
         <ol class="process">
           <li>
-            <button class="zoom" type="button" data-src="assets/research.jpg" data-caption="1. 시장조사 — 또기요: 독거노인 213만 가구, 고령층 스마트폰 보유율 76.6%">
+            <button class="zoom" type="button" data-src="assets/research.jpg" data-insight="독거노인 213만 가구, 자녀와 함께 사는 고령 인구는 10.3%뿐 · 2024년 말 초고령 사회 진입 · 고령층 스마트폰 보유율 76.6%, 건강 앱 사용 경험 57% → 고령층이 디지털 서비스를 쓸 수 있는 시장임을 확인" data-caption="1. 시장조사 — 또기요: 독거노인 213만 가구, 고령층 스마트폰 보유율 76.6%">
               <img src="assets/research.jpg" alt="시장조사 슬라이드: 독거노인 가구 수, 초고령 사회 진입, 고령층 디지털 친화도 그래프" loading="lazy" width="1600" height="900">
             </button>
             <p><b>01 Research</b>시장조사로 문제의 크기를 숫자로 확인</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/plan.jpg" data-caption="2. 기획서 — 쿠팡이츠 기능 개선 · 당근마켓 커뮤니티 활성화(목표 KPI 25%→40%)">
+            <button class="zoom" type="button" data-src="assets/plan.jpg" data-insight="쿠팡이츠: 메뉴와 리뷰를 반복 탐색하다 구매 흐름이 끊기는 문제 → 메뉴별 리뷰 탐색 기능 제안 · 당근마켓: 동네생활 탭 진입은 25% 내외지만 실제 활동자는 3~5% → 목표 KPI 진입 25%→40%, 참여 3~5%→10%" data-caption="2. 기획서 — 쿠팡이츠 기능 개선 · 당근마켓 커뮤니티 활성화(목표 KPI 25%→40%)">
               <img src="assets/plan.jpg" alt="쿠팡이츠 기능 개선 기획서와 당근마켓 커뮤니티 참여 활성화 기획서" loading="lazy" width="1600" height="900">
             </button>
             <p><b>02 Plan</b>배경·목적·KPI가 있는 기획서</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/ia.jpg" data-caption="3. 핵심가치 & IA — 에어비앤비 Front·Admin 정보구조도">
+            <button class="zoom" type="button" data-src="assets/ia.jpg" data-insight="에어비앤비 화면 구조를 마인드맵으로 먼저 스케치한 뒤, Front와 Admin을 Depth별 표로 나누고 화면마다 기획·디자인·개발 작업 여부를 표시" data-caption="3. 핵심가치 & IA — 에어비앤비 Front·Admin 정보구조도">
               <img src="assets/ia.jpg" alt="에어비앤비 마인드맵과 Front, Admin IA 표" loading="lazy" width="1600" height="900">
             </button>
             <p><b>03 IA</b>마인드맵으로 Front·Admin 정보구조 설계</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/persona-eats.jpg" data-caption="4. 퍼소나 — 쿠팡이츠 UX/UI 개선 프로젝트">
+            <button class="zoom" type="button" data-src="assets/persona-eats.jpg" data-insight="이지원(1인 가구 회사원): 메뉴와 리뷰를 번갈아 봐야 해 탐색이 복잡하고, 결국 익숙한 메뉴만 반복 주문 → "빠르고 정확한 정보 = 빠른 결정" 경험이 필요" data-caption="4. 퍼소나 — 쿠팡이츠 UX/UI 개선 프로젝트">
               <img src="assets/persona-eats.jpg" alt="쿠팡이츠 퍼소나 이지원: Needs, Pain Point, Scenario" loading="lazy" width="1600" height="900">
             </button>
             <p><b>04 Persona</b>세그먼트별 태도와 행동 분석</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/journey.jpg" data-caption="5. 저니맵 — 쿠팡이츠 단계별 감정 변화와 UX 개선 포인트">
+            <button class="zoom" type="button" data-src="assets/journey.jpg" data-insight="리뷰를 확인하는 단계에서 감정이 가장 낮아짐 → 메뉴 상세에 리뷰 바로가기 추가, 맛·포장 상태 등 키워드 필터로 원하는 리뷰를 빠르게 탐색" data-caption="5. 저니맵 — 쿠팡이츠 단계별 감정 변화와 UX 개선 포인트">
               <img src="assets/journey.jpg" alt="쿠팡이츠 이용 단계별 감정 곡선과 해결책을 정리한 저니맵" loading="lazy" width="1600" height="900">
             </button>
             <p><b>05 Journey Map</b>감정이 꺾이는 지점에서 개선점 도출</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/sb-eats.jpg" data-caption="6. 스토리보드 — 쿠팡이츠 As-is / To-be">
+            <button class="zoom" type="button" data-src="assets/sb-eats.jpg" data-insight="As-is: 리뷰를 보려면 뒤로 나가야 함 → To-be: 메뉴 상세에서 인기 리뷰 이미지를 바로 보고 팝업으로 확인. 정책·이동 페이지·조건·관리 위치(Admin)까지 명세" data-caption="6. 스토리보드 — 쿠팡이츠 As-is / To-be">
               <img src="assets/sb-eats.jpg" alt="쿠팡이츠 메뉴 상세 화면 As-is와 리뷰 바로 보기를 추가한 To-be 스토리보드" loading="lazy" width="1600" height="900">
             </button>
             <p><b>06 Storyboard</b>As-is/To-be와 정책·조건까지 명세</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/sb-kurly.jpg" data-caption="스토리보드 — 마켓컬리(WEB) 화면 정책 명세">
+            <button class="zoom" type="button" data-src="assets/sb-kurly.jpg" data-insight="화면 요소마다 정책, 이동 페이지, 노출 조건, 관리 위치(Admin 메뉴)를 번호로 연결해 개발·운영이 바로 읽을 수 있는 수준으로 명세" data-caption="스토리보드 — 마켓컬리(WEB) 화면 정책 명세">
               <img src="assets/sb-kurly.jpg" alt="마켓컬리 상품 상세 화면에 번호별 정책·이동 페이지·관리 위치를 적은 스토리보드" loading="lazy" width="1600" height="900">
             </button>
             <p><b>Storyboard+</b>마켓컬리·에어비앤비 웹 화면 정책</p>
           </li>
           <li>
-            <button class="zoom" type="button" data-src="assets/wbs.jpg" data-caption="7. WBS — 오프라인 결제 및 멤버십 운영">
+            <button class="zoom" type="button" data-src="assets/wbs.jpg" data-insight="오프라인 결제 및 멤버십 운영을 계약 · 홍보(온·오프라인) · 인력 채용 · 기존 플랫폼 데이터 이전 · 교육으로 나누고, 2025년 7~12월을 주 단위로 일정화" data-caption="7. WBS — 오프라인 결제 및 멤버십 운영">
               <img src="assets/wbs.jpg" alt="오프라인 결제 및 멤버십 운영 WBS 간트 표" loading="lazy" width="1600" height="900">
             </button>
             <p><b>07 WBS</b>출시까지 업무를 세분화해 일정 관리</p>
@@ -449,7 +516,7 @@
                 <p class="tl-title">AI 응용서비스 플랫폼 구축운영 프로젝트 <mark>우수상</mark></p>
               </li>
               <li>
-                <p class="tl-date">2025.10 — 진행 중</p>
+                <p class="tl-date">2025.10 ~</p>
                 <p class="tl-title">당근대장 AI Director 교육 1기</p>
               </li>
               <li>
@@ -458,7 +525,7 @@
                 <p>한국스마트빌리지협회</p>
               </li>
               <li>
-                <p class="tl-date">2025.04 — 진행 중</p>
+                <p class="tl-date">2025.04 ~</p>
                 <p class="tl-title">당근대장 AI 기획자 Day</p>
                 <p>데이터 과학, 관리자(Admin) 설계, 공간 컴퓨팅 &amp; 멀티모달 AI, MCP</p>
               </li>
@@ -503,7 +570,7 @@
         <p class="eyebrow">Contact</p>
         <h2>표면의 현상보다,<br>사용자의 맥락에서 본질적인 문제를 찾겠습니다.</h2>
         <div class="hero-actions">
-          <a class="btn btn-accent" href="mailto:onjeong026689@gmail.com">onjeong026689@gmail.com</a>
+          <a class="btn btn-accent copy-email" href="mailto:onjeong026689@gmail.com" data-email="onjeong026689@gmail.com">onjeong026689@gmail.com <span class="copy-hint">복사</span></a>
           <a class="btn btn-ghost" href="https://github.com/OnjeongLee">github.com/OnjeongLee</a>
         </div>
       </div>
@@ -521,7 +588,10 @@
     <form method="dialog"><button class="viewer-close" aria-label="닫기">×</button></form>
     <img id="viewer-img" alt="">
     <p id="viewer-cap"></p>
+    <p id="viewer-insight" class="viewer-insight" hidden></p>
   </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="./script.js"></script>
 </body>
