@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- index.html — 이온정 PM 포트폴리오 v5: Halvo식 라이트 히어로(세리프·3D 카드 더미) + 다크 벤토 케이스 본문 (내용 근거: knowledge/career.md, 이미지: assets/ = 포트폴리오 PDF 산출물 페이지) -->
+<!-- index.html — 이온정 PM 포트폴리오 v6: Halvo 레이아웃 톤 하나로 통일 — 웜 본 라이트 바탕, Pretendard + 영문 제목용 Instrument Serif, 올리브 포인트 (내용 근거: knowledge/career.md, 이미지: assets/ = 포트폴리오 PDF 산출물 페이지) -->
 <html lang="ko">
 <head>
   <meta charset="utf-8">
@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="./style.css?v=5c">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="./style.css?v=6o">
 </head>
 <body>
 
@@ -58,16 +58,14 @@
           </div>
           <div class="hero-side">
             <div class="stack" aria-hidden="true">
-              <img class="sc" src="assets/thumb/sitemap-mes.jpg" alt="" style="--i:0" width="720" height="405">
-              <span class="sc sc-dark" style="--i:1"><i>DTERRA</i><b>3 portals</b><small>제약사 · CSO · 관리자</small></span>
-              <img class="sc" src="assets/thumb/ttogiyo-prototype.jpg" alt="" style="--i:2" width="720" height="405">
-              <span class="sc sc-blue" style="--i:3"><i>BizQ · OCR</i><b>92.5%</b><small>5개 모듈 비교 후 채택</small></span>
-              <img class="sc" src="assets/thumb/bizq-storyboard.jpg" alt="" style="--i:4" width="720" height="405">
-              <span class="sc sc-light" style="--i:5"><i>DTERRA · 인증</i><b>4m 30s</b><small>실측이 바꾼 정책</small></span>
-              <img class="sc" src="assets/thumb/journey.jpg" alt="" style="--i:6" width="720" height="405">
-              <span class="sc sc-ink" style="--i:7"><i>MES</i><b>−50%</b><small>데이터 입력·자재관리 시간</small></span>
-              <img class="sc" src="assets/thumb/sb-eats.jpg" alt="" style="--i:8" width="720" height="405">
-              <span class="sc sc-blue2" style="--i:9"><i>Stagecue</i><b>−2 weeks</b><small>예정보다 빠른 마무리</small></span>
+              <figure class="sc" style="--i:0"><figcaption><b>마켓컬리</b><span>Storyboard</span></figcaption><img src="assets/thumb/sb-kurly.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:1"><figcaption><b>쿠팡이츠</b><span>Journey Map</span></figcaption><img src="assets/thumb/journey.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:2"><figcaption><b>에어비앤비</b><span>IA</span></figcaption><img src="assets/thumb/ia.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:3"><figcaption><b>인쇄공장 MES</b><span>Sitemap</span></figcaption><img src="assets/thumb/sitemap-mes.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:4"><figcaption><b>BizQ</b><span>RAG Workflow</span></figcaption><img src="assets/thumb/bizq-workflow.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:5"><figcaption><b>또기요</b><span>RAG Workflow</span></figcaption><img src="assets/thumb/ttogiyo-workflow.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:6"><figcaption><b>BizQ</b><span>Storyboard</span></figcaption><img src="assets/thumb/bizq-storyboard.jpg" alt="" width="720" height="405"></figure>
+              <figure class="sc" style="--i:7"><figcaption><b>또기요</b><span>Prototype</span></figcaption><img src="assets/thumb/ttogiyo-prototype.jpg" alt="" width="720" height="405"></figure>
             </div>
             <ul class="hero-cats" aria-label="케이스 바로가기">
               <li><a href="#work">All <sup>05</sup></a></li>
@@ -99,42 +97,35 @@
         <ol class="work-grid">
           <li class="wg-feature">
             <a href="#case-dterra">
-              <div class="wg-thumb wg-dark" aria-hidden="true">
-                <span class="wg-pills"><i>제약사</i><i>CSO</i><i>관리자</i></span>
-                <span class="wg-big" lang="en">3 portals,<br><em>8 areas.</em></span>
-                <span class="wg-code">CSO × 거래처 → 병의원 → CSO 기본값 → 전체 기본값 → 0</span>
-              </div>
+              <div class="wg-thumb"><div class="win"><p class="win-bar"><b>DTERRA</b><span>Service Planning</span></p><div class="win-cover"><p class="cover-title" lang="en">DTERRA</p><p class="cover-sub">제약사 · CSO · 관리자 3개 포털</p></div></div></div>
               <div class="wg-cap"><b>DTERRA <em class="wi-now">Now</em></b><span>서비스 기획 · B2B · 정산</span></div>
               <p>3개 포털 화면설계 · 가입 인증 정책 · 정산 구간수수료 규칙</p>
             </a>
           </li>
           <li>
             <a href="#case-mes">
-              <div class="wg-thumb"><img src="assets/thumb/sitemap-mes.jpg" alt="" loading="lazy" width="720" height="405"></div>
+              <div class="wg-thumb"><div class="win"><p class="win-bar"><b>인쇄공장 MES</b><span>Sitemap</span></p><img src="assets/thumb/sitemap-mes.jpg" alt="" loading="lazy" width="720" height="405"></div></div>
               <div class="wg-cap"><b>인쇄공장 MES</b><span>PM · B2B</span></div>
               <p>중복 입력·동기화 오류를 코드 체계와 화면 구조로 해결</p>
             </a>
           </li>
           <li>
             <a href="#case-ttogiyo">
-              <div class="wg-thumb"><img src="assets/thumb/ttogiyo-prototype.jpg" alt="" loading="lazy" width="720" height="405"></div>
+              <div class="wg-thumb"><div class="win"><p class="win-bar"><b>또기요</b><span>Prototype</span></p><img src="assets/thumb/ttogiyo-prototype.jpg" alt="" loading="lazy" width="720" height="405"></div></div>
               <div class="wg-cap"><b>또기요</b><span>AI 기획 · STT · RAG</span></div>
               <p>고령 환자 진료 녹음을 보호자용 AI 요약 리포트로</p>
             </a>
           </li>
           <li>
             <a href="#case-bizq">
-              <div class="wg-thumb"><img src="assets/thumb/bizq-storyboard.jpg" alt="" loading="lazy" width="720" height="405"></div>
+              <div class="wg-thumb"><div class="win"><p class="win-bar"><b>BizQ</b><span>Storyboard</span></p><img src="assets/thumb/bizq-storyboard.jpg" alt="" loading="lazy" width="720" height="405"></div></div>
               <div class="wg-cap"><b>BizQ</b><span>AI 기획 · OCR · RAG</span></div>
               <p>흩어진 정부 지원사업 공고를 기업 맞춤으로 추천하는 챗봇</p>
             </a>
           </li>
           <li>
             <a href="#case-stagecue">
-              <div class="wg-thumb wg-blue" aria-hidden="true">
-                <span class="wg-big" lang="en">−2 weeks<br><em>ahead.</em></span>
-                <span class="wg-code">팀원 교체 · 필수/추가 기능 재정렬</span>
-              </div>
+              <div class="wg-thumb"><div class="win"><p class="win-bar"><b>Stagecue</b><span>Platform</span></p><div class="win-cover"><p class="cover-title" lang="en">Stagecue</p><p class="cover-sub">아마추어 연극인 × 극단</p></div></div></div>
               <div class="wg-cap"><b>Stagecue</b><span>PM · 플랫폼</span></div>
               <p>아마추어 연극인과 극단을 잇는 플랫폼, 일정 리스크 관리</p>
             </a>
@@ -755,6 +746,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./script.js?v=5"></script>
+  <script src="./script.js?v=6c"></script>
 </body>
 </html>

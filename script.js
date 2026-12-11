@@ -55,6 +55,32 @@
     setInterval(tick, 1000);
   }
 
+  // 등장 모션 하나: 화면에 들어오면 아래에서 떠오름(같은 곡선·같은 거리). 한 줄에 놓인 카드는 80ms씩 차례로.
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("js");
+    var groups2 = [
+      ".sec-head", ".work-grid > li", ".impact > li", ".case-head", ".case .wrap > .block", ".case .wrap > .split > .block",
+      ".case .wrap > .case-grid > .block", ".case .wrap > .result", ".case .wrap > .star > li", ".case .wrap > .shot",
+      ".case .wrap > .gallery > *", ".process > li", ".timeline > li", ".skills > div", ".contact .wrap > *"
+    ];
+    var targets = [];
+    groups2.forEach(function (sel) {
+      Array.prototype.forEach.call(document.querySelectorAll(sel), function (n) {
+        var sib = n.parentElement ? Array.prototype.indexOf.call(n.parentElement.children, n) : 0;
+        n.style.setProperty("--d", (sib % 4) * 80 + "ms");
+        n.classList.add("rv");
+        targets.push(n);
+      });
+    });
+    var rv = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); rv.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    targets.forEach(function (n) { rv.observe(n); });
+  }
+
   // 알약 메뉴: 지금 보고 있는 구역의 메뉴를 검정 알약으로 표시
   var links = Array.prototype.slice.call(document.querySelectorAll(".nav-links a"));
   var groups = [
