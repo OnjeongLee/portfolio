@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- index.html — 이온정 PM 포트폴리오 v4: 레트로 매거진 디자인(딥그린·머스터드·세리프) + DTERRA 케이스 (내용 근거: knowledge/career.md, 이미지: assets/ = 포트폴리오 PDF 산출물 페이지) -->
+<!-- index.html — 이온정 PM 포트폴리오 v5: Halvo식 라이트 히어로(세리프·3D 카드 더미) + 다크 벤토 케이스 본문 (내용 근거: knowledge/career.md, 이미지: assets/ = 포트폴리오 PDF 산출물 페이지) -->
 <html lang="ko">
 <head>
   <meta charset="utf-8">
@@ -13,119 +13,130 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./style.css?v=5c">
 </head>
 <body>
 
   <a class="skip" href="#work">본문으로 건너뛰기</a>
 
   <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="nav-name" href="#top">이온정</a>
+    <div class="nav-inner">
+      <a class="nav-name" href="#top"><i class="logo-mark" aria-hidden="true"></i>onjeong</a>
       <nav aria-label="주요 메뉴">
         <ul class="nav-links">
           <li><a href="#work">Work</a></li>
           <li><a href="#process">Process</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a class="nav-cta" href="#contact">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <a class="nav-cta copy-email" href="mailto:onjeong026689@gmail.com" data-email="onjeong026689@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main id="top">
 
-    <!-- HERO -->
+    <!-- HERO (참고: Halvo 포트폴리오 템플릿 — 세리프·이탤릭 혼용 헤드라인, 파란 하이라이트, 모노 라벨, 3D 카드 더미) -->
     <section class="hero">
       <div class="wrap">
-        <div class="hero-top">
-          <span>Portfolio — 2026</span>
-          <span>Product Manager · AI 서비스 기획</span>
-          <span class="hero-now"><i aria-hidden="true"></i>(주)이음메디컬세일즈플랫폼 재직 중</span>
-          <span class="asterisk" aria-hidden="true">✳</span>
+        <div class="hero-meta">
+          <p><span id="clock">--:--:--</span> KST · Seoul<br>Case studies 005</p>
+          <p class="hero-index">onjeong : index</p>
+          <p class="hero-now"><i aria-hidden="true"></i>(주)이음메디컬세일즈플랫폼 재직 중</p>
         </div>
-        <p class="hero-word" aria-hidden="true">Portfolio<span class="sticker s1">PM ✳</span><span class="sticker s2">AI 기획</span><span class="sticker s3">B2B · Admin</span></p>
-        <p class="hero-outline" aria-hidden="true">from problem to opportunity</p>
-        <p class="hero-hello">Hello, I'm <em>Onjeong.</em></p>
-        <h1>문제를 드러내고, <span class="scribble">기회로 바꾸는<svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><path d="M152 8C86 4 14 14 9 44c-5 30 80 40 150 38 70-2 134-12 132-40C289 14 214 4 140 9 96 12 52 20 40 30"/></svg></span> PM 이온정입니다.</h1>
-        <p class="lead">현장의 업무 흐름에서 문제를 찾고, 데이터를 어떤 형태로 조직해야 하는지 판단해 해결책을 설계합니다. 지금은 (주)이음메디컬세일즈플랫폼에서 제약 영업 플랫폼 <b>DTERRA</b>의 3개 포털 화면설계와 정산 도메인 기획을 맡고 있습니다. 그전에는 인쇄공장 MES의 구조를 다시 짰고, STT·LLM·RAG를 조합한 AI 서비스 두 건을 문제 정의부터 프로토타입까지 기획했습니다.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#work">케이스 스터디 보기</a>
-          <a class="btn copy-email" href="mailto:onjeong026689@gmail.com" data-email="onjeong026689@gmail.com">onjeong026689@gmail.com <span class="copy-hint">복사</span></a>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="display" lang="en">Every product starts as <mark>a pile of</mark> <mark>problems</mark>. I pull out <em><mark>the one</mark> that matters</em>.</p>
+            <h1>문제를 드러내고, 기회로 바꾸는 PM 이온정입니다.</h1>
+            <p class="lead">현장의 업무 흐름에서 문제를 찾고, 데이터를 어떤 형태로 조직해야 하는지 판단해 해결책을 설계합니다. 지금은 (주)이음메디컬세일즈플랫폼에서 제약 영업 플랫폼 <b>DTERRA</b>의 3개 포털 화면설계와 정산 도메인 기획을 맡고 있습니다. 그전에는 인쇄공장 MES의 구조를 다시 짰고, STT·LLM·RAG를 조합한 AI 서비스 두 건을 문제 정의부터 프로토타입까지 기획했습니다.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">케이스 스터디 보기 <span aria-hidden="true">↗</span></a>
+              <a class="btn copy-email" href="mailto:onjeong026689@gmail.com" data-email="onjeong026689@gmail.com">onjeong026689@gmail.com <span class="copy-hint">복사</span></a>
+            </div>
+          </div>
+          <div class="hero-side">
+            <div class="stack" aria-hidden="true">
+              <img class="sc" src="assets/thumb/sitemap-mes.jpg" alt="" style="--i:0" width="720" height="405">
+              <span class="sc sc-dark" style="--i:1"><i>DTERRA</i><b>3 portals</b><small>제약사 · CSO · 관리자</small></span>
+              <img class="sc" src="assets/thumb/ttogiyo-prototype.jpg" alt="" style="--i:2" width="720" height="405">
+              <span class="sc sc-blue" style="--i:3"><i>BizQ · OCR</i><b>92.5%</b><small>5개 모듈 비교 후 채택</small></span>
+              <img class="sc" src="assets/thumb/bizq-storyboard.jpg" alt="" style="--i:4" width="720" height="405">
+              <span class="sc sc-light" style="--i:5"><i>DTERRA · 인증</i><b>4m 30s</b><small>실측이 바꾼 정책</small></span>
+              <img class="sc" src="assets/thumb/journey.jpg" alt="" style="--i:6" width="720" height="405">
+              <span class="sc sc-ink" style="--i:7"><i>MES</i><b>−50%</b><small>데이터 입력·자재관리 시간</small></span>
+              <img class="sc" src="assets/thumb/sb-eats.jpg" alt="" style="--i:8" width="720" height="405">
+              <span class="sc sc-blue2" style="--i:9"><i>Stagecue</i><b>−2 weeks</b><small>예정보다 빠른 마무리</small></span>
+            </div>
+            <ul class="hero-cats" aria-label="케이스 바로가기">
+              <li><a href="#work">All <sup>05</sup></a></li>
+              <li><a href="#case-dterra">DTERRA · 서비스 기획 <sup>01</sup></a></li>
+              <li><a href="#case-mes">인쇄공장 MES <sup>02</sup></a></li>
+              <li><a href="#case-ttogiyo">또기요 · AI 기획 <sup>03</sup></a></li>
+              <li><a href="#case-bizq">BizQ · AI 기획 <sup>04</sup></a></li>
+              <li><a href="#case-stagecue">Stagecue <sup>05</sup></a></li>
+            </ul>
+          </div>
         </div>
 
         <ul class="impact" aria-label="주요 성과">
-          <li>
-            <strong>50<small>%</small></strong>
-            <span>데이터 입력·자재관리 시간 감소</span>
-            <em>MES 구축 · 사용자 인터뷰 기준</em>
-          </li>
-          <li>
-            <strong>30<small>%</small></strong>
-            <span>작업효율 증가</span>
-            <em>MES 구축 · 사용자 인터뷰 기준</em>
-          </li>
-          <li>
-            <strong>2<small>주</small></strong>
-            <span>예정보다 빠른 마무리</span>
-            <em>Stagecue · 우선순위 재조정</em>
-          </li>
-          <li>
-            <strong>92.5<small>%</small></strong>
-            <span>5개 모듈 비교 후 채택한 OCR 정확도</span>
-            <em>BizQ · 데이터 파이프라인</em>
-          </li>
+          <li><strong>50<small>%</small></strong><span>데이터 입력·자재관리 시간 감소</span><em>MES · 사용자 인터뷰 기준</em></li>
+          <li><strong>30<small>%</small></strong><span>작업효율 증가</span><em>MES · 사용자 인터뷰 기준</em></li>
+          <li><strong>3<small>→</small>5<small>분</small></strong><span>실측 4분 30초로 다시 짠 인증 시간</span><em>DTERRA · 회원가입 정책</em></li>
+          <li><strong>92.5<small>%</small></strong><span>5개 모듈 비교 후 채택한 OCR 정확도</span><em>BizQ · 데이터 파이프라인</em></li>
         </ul>
       </div>
     </section>
 
-    <!-- WORK INDEX -->
+    <!-- WORK GRID -->
     <section id="work" class="section">
       <div class="wrap">
         <header class="sec-head">
-          <p class="eyebrow">Selected Work</p>
-          <h2>케이스 스터디</h2>
+          <h2 lang="en">Selected work, <em>2024 — 2026</em></h2>
+          <p class="sec-lead">카드를 누르면 케이스 스터디로 이동합니다.</p>
         </header>
-        <ol class="work-index">
-          <li>
+        <ol class="work-grid">
+          <li class="wg-feature">
             <a href="#case-dterra">
-              <span class="wi-num">01</span>
-              <span class="wi-title">DTERRA <em class="wi-now">Now</em></span>
-              <span class="wi-desc">3개 포털 화면설계 · 가입 인증 정책 · 정산 구간수수료 규칙</span>
-              <span class="wi-tag">서비스 기획 · B2B · 정산</span>
+              <div class="wg-thumb wg-dark" aria-hidden="true">
+                <span class="wg-pills"><i>제약사</i><i>CSO</i><i>관리자</i></span>
+                <span class="wg-big" lang="en">3 portals,<br><em>8 areas.</em></span>
+                <span class="wg-code">CSO × 거래처 → 병의원 → CSO 기본값 → 전체 기본값 → 0</span>
+              </div>
+              <div class="wg-cap"><b>DTERRA <em class="wi-now">Now</em></b><span>서비스 기획 · B2B · 정산</span></div>
+              <p>3개 포털 화면설계 · 가입 인증 정책 · 정산 구간수수료 규칙</p>
             </a>
           </li>
           <li>
             <a href="#case-mes">
-              <span class="wi-num">02</span>
-              <span class="wi-title">인쇄공장 MES 구축</span>
-              <span class="wi-desc">중복 입력·동기화 오류를 코드 체계와 화면 구조로 해결</span>
-              <span class="wi-tag">PM · B2B · Front/Admin</span>
+              <div class="wg-thumb"><img src="assets/thumb/sitemap-mes.jpg" alt="" loading="lazy" width="720" height="405"></div>
+              <div class="wg-cap"><b>인쇄공장 MES</b><span>PM · B2B</span></div>
+              <p>중복 입력·동기화 오류를 코드 체계와 화면 구조로 해결</p>
             </a>
           </li>
           <li>
             <a href="#case-ttogiyo">
-              <span class="wi-num">03</span>
-              <span class="wi-title">또기요</span>
-              <span class="wi-desc">고령 환자 진료 녹음을 보호자용 AI 요약 리포트로</span>
-              <span class="wi-tag">AI 기획 · STT · RAG</span>
+              <div class="wg-thumb"><img src="assets/thumb/ttogiyo-prototype.jpg" alt="" loading="lazy" width="720" height="405"></div>
+              <div class="wg-cap"><b>또기요</b><span>AI 기획 · STT · RAG</span></div>
+              <p>고령 환자 진료 녹음을 보호자용 AI 요약 리포트로</p>
             </a>
           </li>
           <li>
             <a href="#case-bizq">
-              <span class="wi-num">04</span>
-              <span class="wi-title">BizQ</span>
-              <span class="wi-desc">흩어진 정부 지원사업 공고를 기업 맞춤으로 추천하는 챗봇</span>
-              <span class="wi-tag">AI 기획 · OCR · RAG</span>
+              <div class="wg-thumb"><img src="assets/thumb/bizq-storyboard.jpg" alt="" loading="lazy" width="720" height="405"></div>
+              <div class="wg-cap"><b>BizQ</b><span>AI 기획 · OCR · RAG</span></div>
+              <p>흩어진 정부 지원사업 공고를 기업 맞춤으로 추천하는 챗봇</p>
             </a>
           </li>
           <li>
             <a href="#case-stagecue">
-              <span class="wi-num">05</span>
-              <span class="wi-title">Stagecue</span>
-              <span class="wi-desc">아마추어 연극인과 극단을 잇는 플랫폼, 일정 리스크 관리</span>
-              <span class="wi-tag">PM · 플랫폼</span>
+              <div class="wg-thumb wg-blue" aria-hidden="true">
+                <span class="wg-big" lang="en">−2 weeks<br><em>ahead.</em></span>
+                <span class="wg-code">팀원 교체 · 필수/추가 기능 재정렬</span>
+              </div>
+              <div class="wg-cap"><b>Stagecue</b><span>PM · 플랫폼</span></div>
+              <p>아마추어 연극인과 극단을 잇는 플랫폼, 일정 리스크 관리</p>
             </a>
           </li>
         </ol>
@@ -133,7 +144,7 @@
     </section>
 
     <!-- CASE 01 DTERRA (근거: 포네그리프 「DTERRA 일정」「DTERRA 참여자」「CREG 회원가입 — 전화인증 정책 확정」, 구간수수료 설정 공유 질문, Documents/self made Dterra/docs/admin-v1. 회사 내부 화면 이미지는 싣지 않음) -->
-    <article id="case-dterra" class="case case-feature">
+    <article id="case-dterra" class="case">
       <div class="wrap">
         <header class="case-head">
           <p class="eyebrow">Case 01 · Now</p>
@@ -261,7 +272,7 @@
 
 
     <!-- CASE 02 MES -->
-    <article id="case-mes" class="case case-alt">
+    <article id="case-mes" class="case">
       <div class="wrap">
         <header class="case-head">
           <p class="eyebrow">Case 02</p>
@@ -440,7 +451,7 @@
     </article>
 
     <!-- CASE 03 BizQ -->
-    <article id="case-bizq" class="case case-alt">
+    <article id="case-bizq" class="case">
       <div class="wrap">
         <header class="case-head">
           <p class="eyebrow">Case 04 · AI Project</p>
@@ -570,9 +581,8 @@
     <section id="process" class="section">
       <div class="wrap">
         <header class="sec-head">
-          <p class="eyebrow">Process · Toolkit</p>
-          <h2>기획은 이렇게 합니다</h2>
-          <p class="sec-lead">쿠팡이츠·당근마켓·에어비앤비·마켓컬리 역기획으로 서비스 기획 전 과정을 직접 만들어 봤습니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+          <h2 lang="en">How I <em>plan.</em></h2>
+          <p class="sec-lead"><b>기획은 이렇게 합니다.</b> 쿠팡이츠·당근마켓·에어비앤비·마켓컬리 역기획으로 서비스 기획 전 과정을 직접 만들어 봤습니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
         </header>
         <ol class="process">
           <li>
@@ -631,8 +641,8 @@
     <section id="experience" class="section section-tight">
       <div class="wrap">
         <header class="sec-head">
-          <p class="eyebrow">Experience</p>
-          <h2>경력과 배움</h2>
+          <h2 lang="en">Experience <em>&amp; learning.</em></h2>
+          <p class="sec-lead">경력과 배움</p>
         </header>
         <div class="resume">
           <div class="resume-col">
@@ -719,8 +729,8 @@
     <!-- CONTACT -->
     <section id="contact" class="contact">
       <div class="wrap">
-        <p class="eyebrow">Contact</p>
-        <h2>표면의 현상보다,<br>사용자의 맥락에서 본질적인 문제를 찾겠습니다.</h2>
+        <p class="contact-big" lang="en">Let's solve <em>yours.</em></p>
+        <h2>표면의 현상보다, 사용자의 맥락에서 본질적인 문제를 찾겠습니다.</h2>
         <div class="hero-actions">
           <a class="btn btn-accent copy-email" href="mailto:onjeong026689@gmail.com" data-email="onjeong026689@gmail.com">onjeong026689@gmail.com <span class="copy-hint">복사</span></a>
           <a class="btn btn-ghost" href="https://github.com/OnjeongLee">github.com/OnjeongLee</a>
@@ -745,6 +755,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./script.js"></script>
+  <script src="./script.js?v=5"></script>
 </body>
 </html>
