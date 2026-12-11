@@ -62,7 +62,7 @@
     var groups2 = [
       ".sec-head", ".work-grid > li", ".impact > li", ".case-head", ".case .wrap > .block", ".case .wrap > .split > .block",
       ".case .wrap > .case-grid > .block", ".case .wrap > .result", ".case .wrap > .star > li", ".case .wrap > .shot",
-      ".case .wrap > .gallery > *", ".process > li", ".timeline > li", ".skills > div", ".contact .wrap > *"
+      ".case .wrap > .gallery > *", ".case .wrap > .case-next", ".process > li", ".sub-head", ".timeline > li", ".skills > div", ".contact .wrap > *"
     ];
     var targets = [];
     groups2.forEach(function (sel) {
@@ -79,6 +79,14 @@
       });
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
     targets.forEach(function (n) { rv.observe(n); });
+  }
+
+  // 터치 기기(호버 없음): 작업 카드가 화면 가운데쯤 오면 실제 화면으로 바뀜. 누르면 케이스로 이동.
+  if (window.matchMedia && window.matchMedia("(hover: none)").matches && "IntersectionObserver" in window) {
+    var peek = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.classList.toggle("peek", en.isIntersecting); });
+    }, { rootMargin: "-35% 0px -35% 0px" });
+    Array.prototype.forEach.call(document.querySelectorAll(".work-grid > li"), function (n) { peek.observe(n); });
   }
 
   // 알약 메뉴: 지금 보고 있는 구역의 메뉴를 검정 알약으로 표시

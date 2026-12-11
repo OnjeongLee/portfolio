@@ -70,3 +70,25 @@
 | BizQ | 파이프라인 | 셀레니움 크롤링·기업마당 API, 매일 20:20 자동 업데이트 → PDF/HWP 수집(HWP→PDF) → Google OCR → 800토큰 청크·메타데이터·임베딩 | 포폴 p.26 |
 | BizQ | OCR 비교 | Google Cloud Vision OCR 92.5% · PyMuPDF+PDF Camelot 90.0% · PDFplumber+PyMuPDF 87.5% · PyMuPDF4LLM Loader 82.5% · Partition PDF 13.8% | 포폴 p.27 |
 | 역기획 | 산출물 | 쿠팡이츠 기획서·퍼소나·저니맵·As-is/To-be 스토리보드, 당근마켓 커뮤니티 기획서(KPI 25%→40%, 3~5%→10% 목표), 에어비앤비 IA(Front·Admin)·스토리보드, 마켓컬리 스토리보드, WBS | 포폴 p.4~13 |
+
+## ⑦ DTERRA 케이스 근거 (사이트 v7, 2026-12-12)
+
+| 항목 | 내용 | 근거 |
+|---|---|---|
+| 재직 | 2026.01.21 ~ (주)이음메디컬세일즈플랫폼 개발본부 | 사용자 제공 |
+| 3개 포털 기획 | IA·GNB, 회원가입/로그인, 기본정보, 필터링, EDI, 마이페이지, 설정, 공지·REPORT 화면설계 (제약사/CSO/관리자) — 담당 채리·이온정, 상태 개발완료 | 사내 지식베이스 「DTERRA 일정」 |
+| 고객사 시연 | 제약사 대상 시연 진행 | 사용자 제공 · 「DTERRA 일정」 2026-09-07 회의: 데모 시연을 위해 제약사 EDI·CSO EDI 연동 목표 |
+| 가입 인증 정책 | 번호 입력 5분, 인증 후 제출 1시간, 5회 제한, 원인별 문구, 서류 500MB 통일, 실측 4분 30초, 회귀 24건 PASS | 「CREG 회원가입 — 전화인증 정책 확정」(기획 이온정, 2026-08-18) |
+| 정산 구간수수료 | 적용 순서 5단계, 막는 경우 2가지, 충돌 줄 함께 강조 + 삭제 버튼 | 사내 질문 「[STL-01-001] 구간수수료 줄 적용 순서 · 막는 범위」(이온정 작성) |
+| 정산 문서 담당 | 정산 작업 · 보류 · 유지실패 · 정산 현황 · 구간수수료 | 사내 질문 「구간수수료 새 구조 말 정리 · 온정 님 담당 문서」 |
+| 사이트관리 개편 | 설정 → 임시저장 → 게시, 코드 규칙 잠금, 동시 편집 차단 | Documents/self made Dterra/docs/admin-v1 |
+| 화면 이미지 | 로그인 화면(Figma 제약사 v1.0.0, 로고 띠·회사 정보 잘라냄) | assets/dterra-login.jpg |
+
+## ⑧ AI · 바이브코딩 근거
+
+| 항목 | 내용 | 근거 |
+|---|---|---|
+| Claude 프로토타입 | 또기요 HTML 프로토타입 | 포폴 p.19 |
+| AI 문서화 | DTERRA 관리자 Figma → 목표·워크플로우·PRD·로드맵·리포트 (2026-12-05) | Documents/self made Dterra/docs/admin-v1 (리포트 화면의 제약사명은 'A제약'으로 익명 처리) |
+| 바이브코딩 | 재능지도 34 — Vercel 배포, Supabase Edge Function 결제 승인, RLS 주문 테이블, 관리자 화면 | github.com/OnjeongLee/talent-atlas-34 README · talent-atlas-34.vercel.app |
+| 이 사이트 | Claude Code 제작, GitHub → Vercel 자동 배포 | 이 저장소 |
