@@ -1,32 +1,32 @@
-/* style.css — 이온정 PM 포트폴리오 v9
-   톤앤매너 하나: Halvo 포트폴리오 템플릿 레이아웃 참고 — 웜 본(bone) 라이트 바탕, 올리브 포인트(#5C6A2B) 한 가지, 연한 올리브 하이라이트.
-   글꼴: 큰 제목은 모두 세리프(영문 Instrument Serif + 국문 Noto Serif KR, 굵기 400), 본문·라벨·숫자는 Pretendard. 강조는 이탤릭.
-   모션 하나: 같은 곡선(--ease)으로 아래에서 떠오르는 등장, 카드 호버는 4px 들림. */
+/* style.css — 이온정 PM 포트폴리오 v10
+   톤앤매너 하나: Behance 후르츠패밀리 리디자인 참고 — 검정 바탕, 흰 Pretendard 한 가지 글꼴,
+   둥근 벤토 카드(어두운 그라데이션 + 얇은 테두리), 테두리만 있는 작은 알약 라벨, 선으로 잇는 흐름 칩.
+   큰 제목 규칙: 굵게(700) + 반쪽 강조는 가늘게(300). 포인트는 흰색 하나. 모션: 같은 곡선으로 아래에서 떠오름. */
 
 :root {
-  --paper: #EDEAE0;
-  --card: #F4F2EA;
-  --card-2: #FAF9F3;
-  --panel: #E0DCCE;
-  --ink: #1A1B16;
-  --ink-2: #4C4D44;
-  --ink-3: #8A887C;
-  --line: #D3CEBF;
-  --line-2: #E2DED1;
+  --paper: #050506;
+  --card: #111113;
+  --card-2: #161618;
+  --panel: #18181B;
+  --ink: #F4F4F5;
+  --ink-2: #A8A8AF;
+  --ink-3: #6C6C74;
+  --line: #2A2A2F;
+  --line-2: #222226;
 
-  --accent: #5C6A2B;
-  --accent-deep: #3A4318;
-  --accent-hi: rgba(150, 168, 72, 0.30);
-  --accent-soft: #E5E7D2;
+  --accent: #FFFFFF;
+  --accent-deep: #D6D6D9;
+  --accent-hi: rgba(255, 255, 255, 0.14);
+  --accent-soft: #1E1E22;
 
-  --serif: "Instrument Serif", "Noto Serif KR", Georgia, serif;
   --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
     "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --serif: var(--sans);
 
   --ease: cubic-bezier(.2, .8, .2, 1);
   --wrap: 1240px;
-  --r: 18px;
-  --shadow: 0 1px 0 rgba(0,0,0,.03), 0 12px 32px rgba(26,27,22,.07);
+  --r: 20px;
+  --shadow: 0 0 0 1px #2A2A2F, 0 18px 40px rgba(0,0,0,.5);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -475,3 +475,107 @@ mark { background: var(--accent-hi); color: inherit; padding: 0 .08em; border-ra
   .block, .result, .stat-row li, .solutions li, .zoom, .work-grid li { break-inside: avoid; }
   .case-head { break-after: avoid; }
 }
+
+
+/* ============ v10 — 다크 벤토 (두 번째 참고 핀) 덮어쓰기 ============ */
+body { background: var(--paper); color: var(--ink-2); }
+mark { background: rgba(255,255,255,.14); color: #fff; }
+
+/* 큰 제목: 한 글꼴, 굵게 + 반쪽은 가늘게 */
+.display, .sec-head h2, .sub-head h3, .contact-big, .cover-title, .sc-cover b { font-weight: 700; letter-spacing: -0.045em; color: var(--ink); }
+.display { font-size: clamp(40px, 5.4vw, 80px); line-height: 1.1; }
+.display em, .sec-head h2 em, .sub-head h3 em, .contact-big em { font-style: normal; font-weight: 300; color: var(--ink-2); }
+.sec-head h2 { font-size: clamp(40px, 5vw, 72px); }
+.sub-head h3 { font-size: clamp(30px, 3.4vw, 48px); }
+.contact-big { font-size: clamp(48px, 7.4vw, 112px); }
+.case-head h2 { font-weight: 300; font-size: clamp(44px, 5.6vw, 80px); letter-spacing: -0.045em; color: var(--ink); }
+.case-head h2 .h-sub, .h-sub { font-size: clamp(24px, 2.8vw, 40px); line-height: 1.2; font-weight: 800; letter-spacing: -0.04em; color: #fff; }
+.hero h1 { color: #fff; }
+
+/* 메뉴 */
+.nav-name, .nav-links { background: rgba(22,22,24,.82); box-shadow: 0 0 0 1px var(--line); }
+.logo-mark { background: #fff; }
+.nav-links a { color: var(--ink-2); }
+.nav-links a:hover { background: rgba(255,255,255,.06); color: #fff; }
+.nav-links a.is-active { background: #fff; color: #000; }
+.nav-cta { background: #fff; color: #000; box-shadow: none; }
+.nav-cta:hover { background: var(--accent-deep); }
+
+/* 버튼 · 작은 요소 */
+.btn { background: var(--card-2); border-color: var(--line); color: var(--ink); }
+.btn:hover { background: #1F1F23; border-color: #3A3A40; }
+.btn-primary { background: #fff; border-color: #fff; color: #000; }
+.btn-primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
+.copy-hint { background: rgba(255,255,255,.1); }
+.btn-primary .copy-hint { background: rgba(0,0,0,.08); }
+.hero-now i { background: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.14); }
+.wi-now, .tl-now .tl-title::after { background: #fff; color: #000; }
+.chips li, .mini-link { background: var(--card-2); border-color: var(--line); color: var(--ink); }
+.mini-link:hover { background: #1F1F23; border-color: #fff; }
+.link-arrow { background: #fff; color: #000; }
+.link-arrow:hover { background: var(--accent-deep); }
+.tl-link { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.tl-now .tl-date { color: #fff; }
+.mini-k { color: var(--ink-3); }
+
+/* 카드 더미 */
+.sc { background: var(--card-2); box-shadow: -14px 18px 40px rgba(0,0,0,.6), 0 0 0 1px var(--line); }
+.sc:hover, .sc:focus-visible { box-shadow: -18px 26px 48px rgba(0,0,0,.7), 0 0 0 2px #fff; }
+.sc-bar, .win-bar { background: var(--card-2); border-bottom-color: var(--line); }
+.sc-cover, .win-cover { background: radial-gradient(120% 120% at 100% 0%, #222228 0%, #111113 60%); }
+
+/* 작업 목록 — 벤토 판 */
+.wg-thumb { background: radial-gradient(130% 120% at 0% 0%, #1D1D22 0%, #0E0E10 70%); border: 1px solid var(--line-2); }
+.win { background: var(--card-2); box-shadow: 0 0 0 1px var(--line), 0 24px 48px rgba(0,0,0,.55); }
+.win-note { background: #1B1B1F; color: var(--ink-2); }
+.wg-go { background: #fff; color: #000; }
+
+/* 케이스 — 벤토 카드 */
+.case { border-top-color: var(--line-2); }
+.case-head .eyebrow { background: transparent; border-color: var(--line); color: var(--ink-2); }
+.block { background: linear-gradient(180deg, #151517 0%, #0E0E10 100%); border-color: var(--line-2); }
+.block h3 span { background: transparent; border: 1px solid #3A3A40; color: var(--ink-2); font-weight: 600; }
+.stat-row li, .detail-grid > div, .solutions li, .answer-spec li, .goals, .persona, .star > li, .did-grid > div {
+  background: radial-gradient(140% 120% at 0% 0%, #1E1E23 0%, #111113 70%); border-color: #26262B;
+}
+.stat-row strong, .stat-row li:first-child strong { color: #fff; }
+.flow b { background: #161618; border-color: #3A3A40; color: var(--ink); }
+.flow li:first-child b { background: #fff; border-color: #fff; color: #000; }
+.flow li::after { background: linear-gradient(90deg, #4A4A52, #232327); }
+.compare .pick { background: rgba(255,255,255,.06); }
+.compare .pick th, .compare .pick td { color: #fff; }
+.bar-track { background: #222226; }
+.bar-track span { background: #4A4A52; }
+.bar.is-pick .bar-track span { background: #fff; }
+.rule-demo { background: #0B0B0D; border-color: #26262B; }
+.rule-demo span { background: #121214; border-color: #34343B; color: var(--ink); }
+.rule-demo span:last-of-type { border-color: #fff; color: #fff; }
+.zoom { border-color: var(--line); }
+.zoom:hover { box-shadow: 0 0 0 1px #3A3A40, 0 20px 40px rgba(0,0,0,.6); }
+.result { background: linear-gradient(180deg, #17171A 0%, #0E0E10 100%); border-color: var(--line-2); border-top: 1px solid #fff; }
+.result-stats strong { color: #fff; }
+.learned > b:first-child, .did-well li::before, .solutions li::before, .goals li::before { color: var(--ink-2); }
+.star-result { background: #fff !important; border-color: #fff !important; }
+.star-result .star-k { color: #6C6C74; }
+.star-result strong { color: #000; }
+
+/* 이동 막대 */
+.cn-next { background: #fff; color: #000; }
+.cn-next span { color: #6C6C74; }
+.cn-next b { color: #000; }
+.cn-next i { background: #000; color: #fff; }
+.cn-next:hover { background: var(--accent-deep); }
+
+/* 연락처 · 바닥 */
+.contact { background: radial-gradient(70% 90% at 50% 0%, #1B1B20 0%, #050506 70%); border-top: 1px solid var(--line-2); color: var(--ink-2); }
+.contact h2 { color: var(--ink-2); }
+.contact .btn { background: rgba(255,255,255,.06); border-color: var(--line); color: #fff; }
+.contact .btn:hover { background: rgba(255,255,255,.12); }
+.contact .btn-accent { background: #fff; border-color: #fff; color: #000; }
+.contact .btn-accent:hover { background: var(--accent-deep); }
+.footer { background: #050506; color: var(--ink-3); border-top: 1px solid var(--line-2); }
+
+/* 보기 창 · 알림 */
+.viewer::backdrop { background: rgba(0,0,0,.86); }
+.viewer-insight { background: #F1F1F3; }
+.toast { background: #fff; color: #000; }
